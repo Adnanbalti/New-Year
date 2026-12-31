@@ -1,0 +1,62 @@
+<!doctype html><html lang="ur-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Aschoo ke liye ❤️</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='85' font-size='85'>💜</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font:16px/1.7 Quicksand,sans-serif;color:#f6edff;background:radial-gradient(circle at 50% 0,#35125c,#0a0410 60%) fixed #0a0410;text-align:center;overflow-x:hidden}
+h1,h2,.script{font-family:'Great Vibes',cursive;font-weight:400;line-height:1.25;text-shadow:0 0 18px #d65cff}h1{font-size:clamp(3rem,15vw,6rem)}h2{font-size:2.4rem;margin-bottom:20px}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:30}
+.screen{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;padding:24px}
+[hidden]{display:none!important}section{max-width:760px;margin:auto;padding:55px 18px}
+button{font:600 1rem Quicksand,sans-serif;color:#fff;border:0;border-radius:40px;padding:13px 26px;background:linear-gradient(90deg,#8b2fd6,#e8468f);box-shadow:0 0 22px #b344d988;cursor:pointer}
+.glass{background:#ffffff12;border:1px solid #ffffff2b;border-radius:20px;backdrop-filter:blur(10px);padding:20px}
+.big{font-size:5rem;animation:beat 1s infinite}@keyframes beat{50%{transform:scale(1.15)}}
+#num{font-size:11rem;font-weight:600;text-shadow:0 0 40px #ff5fb0}.pop{animation:pop 1s}@keyframes pop{from{transform:scale(.2);opacity:0}40%{transform:scale(1.15);opacity:1}}
+#year{font:600 clamp(5rem,30vw,11rem)/1.1 Quicksand;color:#ffd97a;text-shadow:0 0 35px #ffb52e;animation:pop 2s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
+.grid button{border-radius:20px;background:#ffffff14;min-height:110px;transition:.3s}.grid button:active,.grid button:hover{transform:perspective(500px) rotateY(12deg) scale(1.05)}
+.line{text-align:left;border-left:2px solid #c65cff;padding-left:20px}.line p{margin:14px 0;transition:.7s}
+.pics{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}@media(min-width:650px){.pics{grid-template-columns:repeat(3,1fr)}}
+.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#fff;padding:7px 7px 28px;border-radius:4px;rotate:-3deg;animation:float 5s ease-in-out infinite;cursor:pointer}.pics img:nth-child(even){rotate:3deg;animation-delay:-2s}.pics img:first-child{box-shadow:0 0 30px #e8468f}
+@keyframes float{50%{translate:0 -8px}}.old img{filter:none;box-shadow:0 0 30px #ffd97a77}
+video{width:100%;max-height:75svh;border-radius:22px;box-shadow:0 0 35px #d14be0aa;background:#000}
+.ticket{background:linear-gradient(120deg,#b8862b,#ffe9a3,#c9962f);color:#3b2400;border-radius:18px;border:3px dashed #7a5510;padding:30px 16px;margin-bottom:20px;font-size:1.5rem;font-weight:600}
+#env{font-size:7rem;background:none;box-shadow:none}#letter{text-align:left;background:#fff8ef;color:#38213f;text-shadow:none;border-radius:12px;padding:24px;animation:pop 1s}#letter p{margin-bottom:14px}
+dialog{margin:auto;width:min(92vw,520px);background:#1d0b30;color:#fff;border:1px solid #c65cff;border-radius:20px;padding:22px;text-align:center;animation:pop .4s}dialog::backdrop{background:#000d}dialog img{max-width:100%;max-height:70svh;display:block;margin:0 auto 14px}
+#music{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;padding:9px 14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}canvas{display:none}}
+</style></head><body><canvas id="c"></canvas><button id="music">🔇 Music</button>
+<div id="s1" class="screen"><div class="big">🎁</div><h1>Hey Tara! ❤️</h1><p>Meray Aschoo, tumhare liye kuch special hai...<br>Ready ho apna surprise dekhne ke liye?</p><button id="go">Haan, ready hoon ✨</button></div>
+<div id="s2" class="screen" hidden><p>Reconnecting...</p><div id="num"></div></div>
+<main id="main" hidden>
+<div class="screen"><h1>Happy New Year</h1><div id="year">2027</div><h2>Welcome to 2027, Aschoo! ❤️</h2><p>New Year 2027: Deploying happiness...</p><button data-to="cards">Chalo, aage dekho ✨</button></div>
+<section id="cards"><h2>Tumhare liye kuch cheezein</h2><div class="grid">
+<button data-say="You are my favourite notification. 🔔">💌 Ek Choti Si Baat</button><button data-to="story">📖 Hamari Kahani</button><button data-to="photos">📸 Kuch Khaas Tasveerein</button><button data-to="old">🕰️ Purani Yaad</button><button data-say="Error 404: Reasons to smile not found... kyunke tumhare paas pehle hi bohat hain! 😄">🎁 Ek Chota Sa Surprise</button></div></section>
+<section id="story"><h2>Kuch kahaniyan dobara shuru hoti hain...</h2><div class="line glass">
+<p>🤝 Taqreeban 4 saal 9 mahine pehle: hamari pehli mulaqat.</p><p>🌫️ Phir ek lamba arsa koi raabta nahi raha.</p><p>🏙️ Zindagi humein alag shehron mein le gayi.</p><p>✅ Taqreeban 1–1.5 mahine pehle: Connection successfully re-established.</p><p>💬 Rozana baatein phir shuru hui. Bug fixed: Missing conversations.</p><p>📍 Ab hum ek hi shehar mein hain. Reconnecting... 100% Complete ❤️</p><p>☕ Aur ek coffee, jis ki mujhe umeed hai.</p></div></section>
+<section id="photos"><h2>Kuch Nayi Tasveerein ❤️</h2><div class="pics" id="new"></div></section>
+<section id="old"><h2>Ek Purani Yaad</h2><div class="pics old" id="was"></div><p>Ek purani tasveer, jo aaj bhi khaas hai...</p></section>
+<section><h2>Kuch Lamhe, Jo Video Mein Qaid Hain ❤️</h2><video src="assets/video.mp4" poster="assets/poster.jpg" controls playsinline preload="metadata"></video><p>Har tasveer ek yaad hoti hai, aur kuch lamhe video mein aur bhi khaas lagte hain... ❤️</p></section>
+<section><h2>Ek Chota Sa Surprise Tumhare Liye</h2><div class="ticket">☕ COFFEE DATE – 2027<br><small>Status: Pending Approval</small></div><button id="tk">Ticket kholo ☕</button><p id="inv" class="glass" hidden>Ab jab hum dobara same city mein hain, toh kyun na kabhi saath coffee pi jaye? Baqi tumhari marzi, Aschoo. ❤️</p></section>
+<section class="glass"><div class="big">💗</div><h2>Sab se pehle apna khayal rakho ❤️</h2><p>Aschoo, sab se pehle tum jaldi se theek ho jao. Allah tumhein sehat de aur hamesha khush rakhe. Apna khayal rakhna, rest karna aur time par dawa lena. Baqi surprises toh hote rahenge. 🌿</p></section>
+<section><h2>Tumhare naam ek khat</h2><button id="env" aria-label="Khat kholo">💌</button><p id="hint">Lifafa kholne ke liye tap karo</p><div id="letter" hidden></div></section>
+<section class="screen"><h2>Bas itna hi tha mera chota sa surprise, Aschoo! ❤️</h2><p>2027 tumhare liye bohat saari khushiyan lekar aaye.<br>Status: Making new memories.</p><h1 id="end">Once Again, Happy New Year 2027! ❤️</h1></section>
+</main><dialog id="d"><div id="db"></div><button onclick="d.close()">Band karo</button></dialog>
+<script>
+const $=id=>document.getElementById(id),x=c.getContext('2d');let P=[],W,H;
+const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();onresize=size;
+const stars=[...Array(70)].map(()=>[Math.random(),Math.random(),Math.random()*6]);
+function boom(n=4){for(let k=0;k<n;k++)setTimeout(()=>{const a=W*(.15+Math.random()*.7),b=H*(.15+Math.random()*.4),h=[320,280,45][k%3];for(let i=0;i<60;i++){const t=Math.random()*7,s=Math.random()*5;P.push([a,b,Math.cos(t)*s,Math.sin(t)*s,80,h])}},k*400)}
+(function draw(t){x.clearRect(0,0,W,H);for(const[a,b,p]of stars){x.fillStyle=`rgba(255,220,255,${.3+.3*Math.sin(t/600+p)})`;x.fillRect(a*W,b*H,2,2)}
+P=P.filter(q=>q[4]-->0);for(const q of P){q[0]+=q[2];q[1]+=q[3];q[3]+=.05;x.fillStyle=`hsla(${q[5]},100%,70%,${q[4]/80})`;x.fillRect(q[0],q[1],3,3)}requestAnimationFrame(draw)})(0);
+go.onclick=()=>{s1.hidden=true;s2.hidden=false;let n=5;(function tick(){if(!n){s2.hidden=true;main.hidden=false;scrollTo(0,0);boom(7);return}num.textContent=n--;num.className='';void num.offsetWidth;num.className='pop';setTimeout(tick,1000)})()};
+function show(h){db.innerHTML=h;d.showModal()}
+document.querySelectorAll('[data-to]').forEach(b=>b.onclick=()=>$(b.dataset.to).scrollIntoView({behavior:'smooth'}));
+document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>show(`<p style="margin-bottom:18px">${b.dataset.say}</p>`));
+for(let i=0;i<9;i++){const m=new Image;m.src=`assets/p${i}.jpg`;m.alt='Aschoo';m.loading='lazy';m.onclick=()=>show(`<img src="${m.src}" alt="Aschoo">`);$(i<7?'new':'was').append(m)}
+tk.onclick=()=>{inv.hidden=false;tk.hidden=true;boom(2)};
+letter.innerHTML=`Dear Tara,|Happy New Year 2027! ❤️|It's funny how life works. Almost five years ago, we met, and then life took us in different directions. For a long time, we had no idea when or whether our paths would cross again.|But somehow, here we are, talking again, sharing little moments and getting to know each other once more.|I don't know what this new year has planned for us, but I hope it brings you endless happiness, good health, peace, success and countless reasons to smile.|I especially hope you recover soon. Please take good care of yourself because your health matters.|And maybe, somewhere in 2027, we can finally turn that little coffee plan into a beautiful real-life moment.|Thank you for becoming a lovely part of the end of my 2026.|Stay happy, stay healthy and keep smiling, Aschoo.|Wishing you a wonderful 2027!|With warm wishes,<br>Someone who calls you Aschoo ❤️`.split('|').map(t=>`<p>${t}</p>`).join('');
+env.onclick=()=>{env.hidden=hint.hidden=true;letter.hidden=false};
+new IntersectionObserver(e=>e[0].isIntersecting&&boom(5)).observe($('end'));
+let A,T;music.onclick=()=>{if(T){clearInterval(T);T=0;music.textContent='🔇 Music';return}A=A||new AudioContext;A.resume();music.textContent='🔊 Music';let i=0;T=setInterval(()=>{const o=A.createOscillator(),g=A.createGain(),n=A.currentTime;o.frequency.value=[262,330,392,494,440,392,330,294][i++%8];g.gain.setValueAtTime(.07,n);g.gain.exponentialRampToValueAtTime(.001,n+1.2);o.connect(g).connect(A.destination);o.start();o.stop(n+1.2)},500)};
+document.querySelector('video').onplay=()=>{if(T)music.onclick()};
+</script></body></html>
